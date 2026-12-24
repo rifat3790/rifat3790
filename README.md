@@ -19,12 +19,12 @@ I build Shopify stores and full stack web apps, from the first layout to launch.
 | :-- | :-- | :-- |
 | [**Code Commandos Hub**](https://rifatportfolio-beige.vercel.app/work/code-commandos-hub) | Web Applications | Next.js, React, TypeScript |
 | [**Thrive**](https://rifatportfolio-beige.vercel.app/work/thrive) | E-Commerce | Shopify, Liquid, JavaScript |
+| [**MONTI**](https://rifatportfolio-beige.vercel.app/work/monti) | Web Applications | Shopify, Shopify Liquid, JavaScript |
 | [**West End**](https://rifatportfolio-beige.vercel.app/work/west-end) | Web Applications | Shopify, Shopify Liquid, JavaScript |
 | [**NAMOOS**](https://rifatportfolio-beige.vercel.app/work/namoos) | E-Commerce | Shopify, Shopify Liquid, JavaScript |
-| [**Mess Management System**](https://rifatportfolio-beige.vercel.app/work/mess-management-system) | Web Applications | Next.js, React, Node.js |
 | [**Centro Messegué**](https://rifatportfolio-beige.vercel.app/work/centro-messegue) | E-Commerce | Shopify, Liquid, HTML5 |
 
-[See all 34 projects](https://rifatportfolio-beige.vercel.app/projects)
+[See all 39 projects](https://rifatportfolio-beige.vercel.app/projects)
 <!-- /projects -->
 
 ## What I can build for you
